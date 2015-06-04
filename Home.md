@@ -13,12 +13,20 @@ Require `testlink-connect` in your `.js` file.
 
     var TestlinkConnect = require("testlink-connect");
 
-Initialize your your instance of `testlink-connect` into a variable. You will need the xmlrpc url as well as your testlink API key.
+Initialize your your instance of `testlink-connect` into a variable. 
+
+    var tc = new TestlinkConnect(<apiKey>, <url>);
+
+You can find your api key, on the account settings page of your testlink. You can find it by going to your testlink url and adding '/lib/usermanagement/userInfo.php'. It will probably look like the image below.
+
+
+
+You will need the xmlrpc url as well as your testlink API key.
 
 `<testlink url>/lib/usermanagement/userInfo.php`
 `<testlink url>/lib/api/xmlrpc/v1/xmlrpc.php`
 
-    var tc = new TestlinkConnect(<apiKey>, <url>);
+
 
 
 [Method Descriptions](../Methods)
