@@ -4,17 +4,16 @@ There will be methods here
 [[Methods#<method>|<text>]]
 -->
 
-======getBuildsForTestPlan======
-<pre>
-testlink.getBuildsForTestPlan({testplanid: "606062"},function(callback){ 
-    console.log(callback); 
-});
-</pre>
 
-=====getProjectPlatforms=====
 
 <!--Example link
-=====getProjectPlatforms=====
+======<method name>======
+<Description>
+<parameters>
+
+<pre>
+  <code>
+</pre>
 
 [[Methods#<method>|<text>]]
 -->
