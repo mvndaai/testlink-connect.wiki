@@ -3,5 +3,10 @@ There will be methods here
 
 
 =====getBuildsForTestPlan=====
+<pre>
+testlink.getBuildsForTestPlan({testplanid: "606062"},function(callback){ 
+    console.log(callback); 
+});
+</pre>
 
 =====getProjectPlatforms=====
