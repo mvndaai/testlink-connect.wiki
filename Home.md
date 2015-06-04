@@ -15,18 +15,25 @@ Require `testlink-connect` in your `.js` file.
 
 Initialize your your instance of `testlink-connect` into a variable. 
 
-    var tc = new TestlinkConnect(<apiKey>, <url>);
+    var tc = new TestlinkConnect(<api key>, <xmlrpc url>);
 
 You can find your api key, on the account settings page of your testlink. You can find it by going to your testlink url and adding '/lib/usermanagement/userInfo.php'. It will probably look like the image below.
 
+![Testlink API Key](http://i.imgur.com/gGG2tBQ.jpg)
+
+The xmlrp url is usually your testlink url plug '/lib/api/xmlrpc/v1/xmlrpc.php' If you go there you should see the text "XML-RPC server accepts POST requests only."
 
 
-You will need the xmlrpc url as well as your testlink API key.
+##### Test to make sure that everything is working
 
-`<testlink url>/lib/usermanagement/userInfo.php`
-`<testlink url>/lib/api/xmlrpc/v1/xmlrpc.php`
+    tc.getTestLinkVersion(function(callback){ 
+       console.log(callback); 
+    });
+
+It should print something like this to your console:
+
+    { string: '1.9.13' }
 
 
-
-
-[Method Descriptions](../Methods)
+#### Methods
+Go to the [Method Descriptions](../Methods) page to see the list of methods and how to use them.
