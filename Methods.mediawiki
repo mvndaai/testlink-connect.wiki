@@ -1,8 +1,10 @@
 There will be methods here
 
+<!--Example link
+[[Methods#<method>|<text>]]
+-->
 
-
-=====getBuildsForTestPlan=====
+======getBuildsForTestPlan======
 <pre>
 testlink.getBuildsForTestPlan({testplanid: "606062"},function(callback){ 
     console.log(callback); 
@@ -10,3 +12,10 @@ testlink.getBuildsForTestPlan({testplanid: "606062"},function(callback){
 </pre>
 
 =====getProjectPlatforms=====
+
+<!--Example link
+=====getProjectPlatforms=====
+
+[[Methods#<method>|<text>]]
+-->
+
