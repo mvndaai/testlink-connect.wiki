@@ -2,6 +2,6 @@ There will be methods here
 
 
 
-====getBuildsForTestPlan====
+=====getBuildsForTestPlan=====
 
-====getProjectPlatforms====
+=====getProjectPlatforms=====
