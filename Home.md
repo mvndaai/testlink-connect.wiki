@@ -35,5 +35,5 @@ It should print something like this to your console:
     { string: '1.9.13' }
 
 
-#### Methods
-Go to the [Method Descriptions](../Methods) page to see the list of methods and how to use them.
+#### Going Forward
+Go to the [Methods](../Methods) page to see the list of methods and how to use them.
