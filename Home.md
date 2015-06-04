@@ -1,4 +1,4 @@
 ### Welcome to the testlink-connect wiki!
 
-Getting Started
-Methods
+
+[Method Descriptions](https://github.com/mvndaai/testlink-connect/wiki/Methods)
