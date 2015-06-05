@@ -1,28 +1,27 @@
 This will hold all the parameters that can be handed to `testlink-connect` and where to find them
-
-##### testprojectid
+<!-- 
+Linking to other parameters
 [link](https://github.com/mvndaai/testlink-connect/wiki/Parameters#downloadpath) 
 [symlink](./Parameters#downloadpath) 
+-->
+
+
+##### testprojectid
 ##### testprojectname
 ##### testplanid
 ##### testsuiteid
 ##### testcasename
 ##### authorlogin
 ##### summary
-##### testCaseExternalId 
-##### testCaseId
-
-
-##### downloadPath
-##### customFieldName
+##### testcaseexternalid 
+##### testcaseid
+##### downloadpath
+##### customfieldname
 ##### details
 ##### version
 ##### testplanname
-##### userId
+##### userid
 ##### user
-##### uploadPath
+##### uploadpath
 ##### fileName
 ##### nodeId
-
-
-
