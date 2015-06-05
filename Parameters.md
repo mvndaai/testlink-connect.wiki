@@ -5,23 +5,31 @@ Linking to other parameters
 [symlink](./Parameters#downloadpath) 
 -->
 
-
-##### testprojectid
-##### testprojectname
-##### testplanid
-##### testsuiteid
-##### testcasename
-##### authorlogin
-##### summary
-##### testcaseexternalid 
-##### testcaseid
-##### downloadpath
-##### customfieldname
-##### details
-##### version
-##### testplanname
-##### userid
-##### user
-##### uploadpath
-##### fileName
-##### nodeId
+#### authorlogin
+#### buildid
+#### bugid
+#### customfieldname
+#### custonfiledvalue
+#### details
+#### downloadpath
+#### executiontype
+#### fileName
+#### nodeId
+#### notes
+#### overwrite
+#### platformname
+#### status
+#### steps
+#### summary
+#### testcaseexternalid 
+#### testcaseid
+#### testcasename
+#### testplanid
+#### testplanname
+#### testprojectid
+#### testprojectname
+#### testsuiteid
+#### uploadpath
+#### user
+#### userid
+#### version
