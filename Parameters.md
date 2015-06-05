@@ -2,7 +2,7 @@ This will hold all the parameters that can be handed to `testlink-connect` and w
 
 ##### testprojectid
 [link](https://github.com/mvndaai/testlink-connect/wiki/Parameters#downloadPath) 
-[symlink](https://www.npmjs.com/package/testlink-connect) 
+[symlink](./Parameters#downloadPath) 
 ##### testprojectname
 ##### testplanid
 ##### testsuiteid
