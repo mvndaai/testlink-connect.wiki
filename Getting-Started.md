@@ -1,6 +1,6 @@
 ### Welcome to the testlink-connect wiki!
 
-`testlink-connect` is a node module that can be used to interact with testlinks xmlrpc api.
+`testlink-connect` is a node module that can be used to interact with testlink's xmlrpc api.
 #### Downloading
 
 To download from [npmjs.org](https://www.npmjs.com/package/testlink-connect) 
