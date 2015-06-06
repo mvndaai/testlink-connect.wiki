@@ -23,7 +23,8 @@ The hopefully in the future we will support all the methods that the [java imple
 **parameters:**
 [testplanid](./Parameters#testplanid)
 
-    tc.getBuildsForTestPlan({testplanid: "111111"},function(callback){ console.log(callback); });
+    var obj = {testplanid: "111111"};
+    tc.getBuildsForTestPlan(obj,function(callback){ console.log(callback); });
 
 ### getDevKey
 
