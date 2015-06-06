@@ -9,6 +9,16 @@ There will be methods here
 [summary](./Parameters#summary)
 [steps](./Parameters#steps)
 
+    var obj = {
+        testprojectid:"54321",
+        testsuiteid:"12234",
+        testcasename:"Name of test case",
+        authorlogin:"username",
+        summary:"A summary"
+    };
+    tc.createTestCase(obj,function(callback){ console.log(callback); });
+
+
 ### getBuildsForTestPlan
 ### getDevKey
 ### getExecCountersByBuild
