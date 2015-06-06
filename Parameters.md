@@ -6,8 +6,11 @@ Linking to other parameters
 -->
 
 #### authorlogin
+<!-- [symlink](./Parameters#authorlogin) -->
 #### buildid
+<!-- [symlink](./Parameters#buildid) -->
 #### bugid
+<!-- [symlink](./Parameters#bugid) -->
 #### customfieldname
 #### custonfiledvalue
 #### details
