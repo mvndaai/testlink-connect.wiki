@@ -20,7 +20,16 @@ The hopefully in the future we will support all the methods that the [java imple
 
 
 ### getBuildsForTestPlan
+**parameters:**
+[testplanid](./Parameters#testplanid)
+
+    tc.getBuildsForTestPlan({testplanid: "111111"},function(callback){ console.log(callback); });
+
 ### getDevKey
+
+    console.log (tc.getDevKey());
+
+
 ### getExecCountersByBuild
 ### getFirstLevelTestSuitesForTestProject
 ### getFullPath
