@@ -52,6 +52,8 @@ The hopefully in the future we will support all the methods that the [java imple
     var objExternal = {testplanid:"111111", testcaseexternalid:"TC-444444" };
     tc.getLastExecutionResult(objExternal,function(callback){ console.log(callback); });
 
+or
+
     var objInternal = {testplanid:"111111", testcaseid:"222222" }
     tc.getLastExecutionResult(objInternal,function(callback){ console.log(callback); });
 
@@ -103,6 +105,8 @@ The hopefully in the future we will support all the methods that the [java imple
         overwrite: "true"
     };
     tc.reportTCResult(objInternal,function(callback){ console.log(callback); });
+
+or
 
     var objInternal = {
         user: "usernam",
