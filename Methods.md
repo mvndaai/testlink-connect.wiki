@@ -72,6 +72,9 @@ The hopefully in the future we will support all the methods that the [java imple
 ### getTestSuitesForTestPlan
 ### getTestSuitesForTestSuite
 ### getUrl
+
+    console.log (tc.getUrl());
+
 ### getUserByID
 ### getUserByLogin
 ### removePlatformFromTestPlan
