@@ -1,4 +1,4 @@
-There will be methods here
+The hopefully in the future we will support all the methods that the [java implementation](http://testlinkjavaapi.sourceforge.net/apidocs/br/eti/kinoshita/testlinkjavaapi/TestLinkAPI.html) supports.
 
 ### createTestCase
 **parameters:**
@@ -55,4 +55,3 @@ There will be methods here
 
 
 
-The hopefully in the future we will support all the methods that the [java implementation](http://testlinkjavaapi.sourceforge.net/apidocs/br/eti/kinoshita/testlinkjavaapi/TestLinkAPI.html) supports
