@@ -1,7 +1,7 @@
 The hopefully in the future we will support all the methods that the [java implementation](http://testlinkjavaapi.sourceforge.net/apidocs/br/eti/kinoshita/testlinkjavaapi/TestLinkAPI.html) supports.
 
 ### createTestCase
-**parameters:**
+**required parameters:**
 [testprojectid](./Parameters#testprojectid)
 [testsuiteid](./Parameters#testsuiteid)
 [testcasename](./Parameters#testcasename)
@@ -20,7 +20,7 @@ The hopefully in the future we will support all the methods that the [java imple
 
 
 ### getBuildsForTestPlan
-**parameters:**
+**required parameters:**
 [testplanid](./Parameters#testplanid)
 
     var obj = {testplanid: "111111"};
@@ -34,7 +34,28 @@ The hopefully in the future we will support all the methods that the [java imple
 ### getExecCountersByBuild
 ### getFirstLevelTestSuitesForTestProject
 ### getFullPath
+**required parameters:**
+[nodeid](./Parameters#nodeid)
+
+    var obj = {nodeid:"555555"};
+    tc.getFullPath(obj,function(callback){ console.log(callback); });
+
 ### getLastExecutionResult
+**required parameters:**
+[testplanid](./Parameters#testplanid)
+
+**interchangeable parameters:**
+[testcaseexternalid](./Parameters#testcaseexternalid)
+[testcaseid](./Parameters#testcaseid)
+
+
+    var objExternal = {testplanid:"111111", testcaseexternalid:"TC-444444" };
+    tc.getLastExecutionResult(objExternal,function(callback){ console.log(callback); });
+
+    var objInternal = {testplanid:"111111", testcaseid:"222222" }
+    tc.getLastExecutionResult(,function(callback){ console.log(callback); });
+
+
 ### getProjectPlatforms
 ### getProjects
 ### getProjectTestPlans
