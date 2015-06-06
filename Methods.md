@@ -53,7 +53,7 @@ The hopefully in the future we will support all the methods that the [java imple
     tc.getLastExecutionResult(objExternal,function(callback){ console.log(callback); });
 
     var objInternal = {testplanid:"111111", testcaseid:"222222" }
-    tc.getLastExecutionResult(,function(callback){ console.log(callback); });
+    tc.getLastExecutionResult(objInternal,function(callback){ console.log(callback); });
 
 
 ### getProjectPlatforms
@@ -79,7 +79,41 @@ The hopefully in the future we will support all the methods that the [java imple
 ### getUserByLogin
 ### removePlatformFromTestPlan
 ### reportTCResult
-### reportTCResultOverwrite
+**required parameters:**
+[user](./Parameters#user)
+[testplanid](./Parameters#testplanid)
+[buildid](./Parameters#buildid)
+[status](./Parameters#status)
+
+**interchangeable parameters:**
+[testcaseexternalid](./Parameters#testcaseexternalid)
+[testcaseid](./Parameters#testcaseid)
+
+**optional parameters:**
+[overwrite](./Parameters#overwrite)
+
+
+    var objExternal = {
+        user: "username",
+        testplanid: "111111",
+        buildid: "7777",
+        testcaseexternalid: "TC-444444",
+        notes: "",
+        status: "p",
+        overwrite: "true"
+    };
+    tc.reportTCResult(objInternal,function(callback){ console.log(callback); });
+
+    var objInternal = {
+        user: "usernam",
+        testplanid: "111111",
+        buildid: "7777",
+        testcaseid: "222222",
+        notes: "",
+        status: "f",
+    };
+    tc.reportTCResult(objInternal,function(callback){ console.log(callback); });
+
 ### setTestCaseExecutionType
 ### updateTestCase
 ### updateTestCaseCustomFieldDesignValue
