@@ -17,11 +17,11 @@ Initialize your your instance of `testlink-connect` into a variable.
 
     var tc = new TestlinkConnect(<api key>, <xmlrpc url>);
 
-You can find your api key, on the account settings page of your testlink. You can find it by going to your testlink url and adding '/lib/usermanagement/userInfo.php'. It will probably look like the image below.
+You can find your `api key`, on the account settings page of your testlink. You can find it by going to your **testlink url** plus **'/lib/usermanagement/userInfo.php'**. It will probably look like the image below.
 
 ![Testlink API Key](http://i.imgur.com/gGG2tBQ.jpg)
 
-The xmlrp url is usually your testlink url plug '/lib/api/xmlrpc/v1/xmlrpc.php' If you go there you should see the text "XML-RPC server accepts POST requests only."
+The `xmlrp url` is usually your **testlink url** plus **'/lib/api/xmlrpc/v1/xmlrpc.php'**. If you go there you should see the text "XML-RPC server accepts POST requests only."
 
 
 ##### Test to make sure that everything is working
